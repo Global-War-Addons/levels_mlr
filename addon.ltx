@@ -1,0 +1,21 @@
+; Пак локаций "Локации MLR": мир MLR (18 уровней, all.spawn с графом) поверх текущей GlobalWar.
+; Пак - провайдер слота world: его gamedata\ накладывается, только пока пак активен.
+; Выбор пака: консоль level_pack_switch levels_mlr в главном меню или ключ запуска -level_pack levels_mlr.
+; Подробности - README.md рядом.
+
+[addon]
+id      = levels_mlr
+version = 0.1.0
+type    = location
+; В паке есть скрипт gamedata\scripts\gw_location_pack_data.script (данные уровней пака), поэтому указана
+; минимальная версия Addons API. Своей Lua-части ([lua] entry) и плагина у пака нет.
+api_min = 0.1.0
+; Релизы игры, для которых сделан пак. Лаунчер ставит его только в эти установки; без поля аддон не ставится.
+game = Global-War-Dev
+
+[location]
+; Поколение сейвов пака. Поднимать при каждой пересборке all.spawn или уровней, ломающей старые сейвы.
+save_compat = 1
+; id строк названия и описания: gamedata\configs\text\<язык>\st_level_pack_levels_mlr.xml
+name        = st_level_pack_levels_mlr
+description = st_level_pack_levels_mlr_descr

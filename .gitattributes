@@ -1,0 +1,33 @@
+# Бинарные данные пака - Git LFS (иначе push файлов больше 100 МБ отклонит GitLab)
+# Внутри сабмодуля gamedata действуют его собственные .gitattributes.
+level filter=lfs diff=lfs merge=lfs -text
+*.ai filter=lfs diff=lfs merge=lfs -text
+*.cform filter=lfs diff=lfs merge=lfs -text
+*.game filter=lfs diff=lfs merge=lfs -text
+*.geom filter=lfs diff=lfs merge=lfs -text
+*.geomx filter=lfs diff=lfs merge=lfs -text
+*.hom filter=lfs diff=lfs merge=lfs -text
+*.details filter=lfs diff=lfs merge=lfs -text
+*.lights filter=lfs diff=lfs merge=lfs -text
+*.som filter=lfs diff=lfs merge=lfs -text
+*.ps_static filter=lfs diff=lfs merge=lfs -text
+*.snd_static filter=lfs diff=lfs merge=lfs -text
+*.spawn filter=lfs diff=lfs merge=lfs -text
+*.ogf filter=lfs diff=lfs merge=lfs -text
+*.dds filter=lfs diff=lfs merge=lfs -text
+*.thm filter=lfs diff=lfs merge=lfs -text
+*.tga filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.webp filter=lfs diff=lfs merge=lfs -text
+*.ogg filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.avi filter=lfs diff=lfs merge=lfs -text
+*.xr filter=lfs diff=lfs merge=lfs -text
+*.db filter=lfs diff=lfs merge=lfs -text
+*.xdb filter=lfs diff=lfs merge=lfs -text
+*.zip binary
+*.7z binary
+*.rar binary
