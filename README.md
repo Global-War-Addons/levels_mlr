@@ -55,3 +55,14 @@ MLR_pack_levels_Dev\
 
 `save_compat = 1`. Если пересобрать `all.spawn` или уровни так, что старые сейвы ломаются, поднимите
 `save_compat` в `addon.ltx`.
+
+## Публикация коммитов
+
+Пак — это несколько репозиториев: уровни и `textures` (`gamedata\levels\*`, `gamedata\textures`, GitLab
+`great-war/level_packs/mlr_pack_levels`), `gamedata` (GitLab) и корень пака (`addon.ltx`, `catalog\`, `.github\`,
+GitHub `Global-War-Addons/levels_mlr`). Отправка коммитов по всем сразу (Windows: Git Bash):
+
+```bash
+bash .github/push.sh           # сабмодули -> gamedata -> корень (корень уходит без сабмодулей)
+bash .github/push.sh --check   # только проверить, что уже отправлено и что осталось
+```

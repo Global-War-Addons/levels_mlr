@@ -55,3 +55,14 @@ The engine does not mount the `.git` service files: they have the "hidden" attri
 
 `save_compat = 1`. If `all.spawn` or the levels are rebuilt so that old saves break, raise `save_compat`
 in `addon.ltx`.
+
+## Publishing the commits
+
+The pack is several repositories: the levels and `textures` (`gamedata\levels\*`, `gamedata\textures`, GitLab
+`great-war/level_packs/mlr_pack_levels`), `gamedata` (GitLab) and the root of the pack (`addon.ltx`, `catalog\`,
+`.github\`, GitHub `Global-War-Addons/levels_mlr`). Sending the commits of all of them at once (Windows: Git Bash):
+
+```bash
+bash .github/push.sh           # submodules -> gamedata -> root (the root goes without submodules)
+bash .github/push.sh --check   # only check what is already pushed and what is left
+```
